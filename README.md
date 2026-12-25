@@ -202,7 +202,6 @@ SUPPORT-TICKET-CLASSIFICATION/
 
 The complete implementation of the project is available in the Jupyter Notebook.
 
-**Notebook:** [Support Ticket Classification.ipynb](notebooks/Support%20Ticket%20Classification.ipynb)
 
 The notebook includes:
 
